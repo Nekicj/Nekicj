@@ -1,43 +1,40 @@
-<h1 align="center">Hi 👋, I'm Nekicj</h1>
-<h3 align="center">Simple fullstack-developer from Kazakhstan</h3>
+### Hi, I'm Nekicj 👋
 
-#### Which positions I am able to work in:
-[![My Skills](https://skillicons.dev/icons?i=python,js,java,cs,blender,azure,html,css,postgres,unity)](https://skillicons.dev)
+Fullstack developer from Kazakhstan. I build Telegram bots, web backends, indie games and code for FTC robots.
 
-#### Frameworks and libraries:
-[![My Skills](https://skillicons.dev/icons?i=bots,discordjs,django,fastapi,flask,qt,nodejs,flutter)](https://skillicons.dev)
+<br/>
 
-#### DevOps:
-[![My Skills](https://skillicons.dev/icons?i=docker,git,github)](https://skillicons.dev)
+**Languages**
 
-#### Other:
-[![My Skills](https://skillicons.dev/icons?i=linux,notion,obsidian,replit,vim,nginx,bash)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=python,java,cs,js,ts,dart,html,css)](https://skillicons.dev)
+
+**Web & bots**
+
+[![Web](https://skillicons.dev/icons?i=django,fastapi,flask,astro,react,tailwind,nodejs,discordjs,bots)](https://skillicons.dev)
+
+**Java backend**
+
+[![Java backend](https://skillicons.dev/icons?i=spring,hibernate,maven,gradle,idea,postman)](https://skillicons.dev)
+
+**Games, 3D & apps**
+
+[![Games](https://skillicons.dev/icons?i=godot,unity,blender,flutter,qt,androidstudio)](https://skillicons.dev)
+
+**Data & infra**
+
+[![Infra](https://skillicons.dev/icons?i=postgres,sqlite,docker,nginx,vercel,azure,linux,bash,git,github)](https://skillicons.dev)
 
 <details>
-  <summary>Python</summary>  
+<summary><b>Everything else</b></summary>
+<br/>
 
-  ## FrameWorks:
-  ### AI:
-  ![TensorFlow](https://img.shields.io/badge/TensorFlow-blue?style=for-the-badge&logo=TensorFlow&logoColor=000000&color=ffffff)
-  ![Scikit-learn](https://img.shields.io/badge/ScikitLearn-blue?style=for-the-badge&logo=Scikit-learn&logoColor=000000&color=ffffff)
-  ![PyTorch](https://img.shields.io/badge/PyTorch-blue?style=for-the-badge&logo=PyTorch&logoColor=000000&color=ffffff)
-  ![Numpy](https://img.shields.io/badge/Numpy-blue?style=for-the-badge&logo=Numpy&logoColor=000000&color=ffffff)
-  ![Pandas](https://img.shields.io/badge/Pandas-blue?style=for-the-badge&logo=Pandas&logoColor=000000&color=ffffff)
+- **Java backend** — Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · Lombok · JUnit · Maven / Gradle
+- **Game dev** — libGDX + LWJGL3 · Godot 4 · Unity · Blender (low-poly / PSX)
+- **Web** — Django REST Framework · FastAPI · SQLAlchemy · Alembic · Astro + React + Tailwind
+- **Bots** — aiogram · pyTelegramBotAPI · yowsup · discord.py
+- **Automation** — Playwright · Scrapy · requests · pynput
+- **Desktop** — CustomTkinter · PyQt5 · Kivy · PyInstaller
+- **AI / data** — TensorFlow · scikit-learn · PyTorch · NumPy · Pandas
+- **Robotics** — FTC SDK (Java, Android)
 
-  ### Bots
-  ![Aiogram](https://img.shields.io/badge/Aiogram-blue?style=for-the-badge&logo=Telegram&logoColor=000000&color=ffffff)
-  ![Telebot](https://img.shields.io/badge/Telebot-blue?style=for-the-badge&logo=Telegram&logoColor=000000&color=ffffff)
-  ![Yowsup](https://img.shields.io/badge/yowsup-blue?style=for-the-badge&logo=Whatsapp&logoColor=000000&color=ffffff)
-  ![Discord.py](https://img.shields.io/badge/discord.py-blue?style=for-the-badge&logo=Discord&logoColor=000000&color=ffffff)
-
-  ### Sites
-  ![FastApi](https://img.shields.io/badge/FastApi-blue?style=for-the-badge&logo=FastAPI&logoColor=000000&color=ffffff)
-  ![Django](https://img.shields.io/badge/Django-blue?style=for-the-badge&logo=Django&logoColor=000000&color=ffffff)
-  ![Flask](https://img.shields.io/badge/Flask-blue?style=for-the-badge&logo=Flask&logoColor=000000&color=ffffff)
-  
-  ### Other
-  ![Kivy](https://img.shields.io/badge/Kivy-blue?style=for-the-badge&logo=Android&logoColor=000000&color=%23ffffff)
-  ![Pyqt5](https://img.shields.io/badge/PyQt-blue?style=for-the-badge&logo=Qt&logoColor=000000&color=ffffff)
-  
 </details>
-
